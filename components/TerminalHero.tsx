@@ -339,7 +339,7 @@ export function TerminalHero({ lang }: { lang: Lang }) {
   };
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", width: "100%", maxWidth: 520 }}>
+    <div style={{ display: "flex", flexDirection: "column", width: "100%", maxWidth: 520, minHeight: 420 }}>
       {/* Telegram user bubble — left */}
       <TelegramBubble msg={tgMessages[tgMsg]} visible={bubbleVisible} />
 
